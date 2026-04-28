@@ -49,7 +49,13 @@ Convert the voice of an existing audio file.
 
 ## Installation
 
-### Option 1: Docker (Recommended)
+### Option 1: RunPod (Easiest)
+
+[![Deploy on RunPod](https://img.shields.io/badge/Deploy-RunPod-blueviolet)](https://console.runpod.io/deploy?template=xb51emh3pj&ref=2vdt3dn9)
+
+Deploy directly on RunPod with a single click: https://console.runpod.io/deploy?template=xb51emh3pj&ref=2vdt3dn9
+
+### Option 2: Docker (Recommended)
 
 Run the pre-built image:
 ```bash
@@ -67,7 +73,7 @@ Models are automatically downloaded on first start. To persist models across con
 docker build -t vibevoice_server .
 ```
 
-### Option 2: Local Installation
+### Option 3: Local Installation
 
 1. Install dependencies:
 ```bash
